@@ -13,4 +13,4 @@ COPY . .
 # Install the project and run the tests; a failing test fails the build
 RUN uv sync --locked --dev && uv run pytest
 
-CMD ["uv", "run", "python", "-m", "hackproj"]
+CMD ["uv", "run", "python", "-m", "main"]
